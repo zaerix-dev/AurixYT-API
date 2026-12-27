@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 264" width="1200" height="264">
+  <defs>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0c10"/>
+      <stop offset="100%" stop-color="#12141b"/>
+    </linearGradient>
+  </defs>
+
+  <g font-family="'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+    <!-- Card 1 -->
+    <rect x="0" y="0" width="588" height="122" rx="14" fill="url(#cardBg)" stroke="#27272a" stroke-width="1.4"/>
+    <rect x="22" y="24" width="38" height="38" rx="10" fill="#181a20" stroke="#3f3f46"/>
+    <text x="41" y="49" text-anchor="middle" font-size="18" fill="#ffffff">⚡</text>
+    <text x="76" y="42" font-size="16" font-weight="800" letter-spacing="1.2" fill="#fafafa">VERIFIED 1 MB RANGED DOWNLOADS</text>
+    <text x="76" y="68" font-size="13.5" fill="#a1a1aa">Fetches CDN streams in 1 MB ranged chunks with 3× retry per chunk</text>
+    <text x="76" y="90" font-size="13.5" fill="#a1a1aa">and exact byte-size checks — zero mid-song drops or truncated files.</text>
+
+    <!-- Card 2 -->
+    <rect x="612" y="0" width="588" height="122" rx="14" fill="url(#cardBg)" stroke="#27272a" stroke-width="1.4"/>
+    <rect x="634" y="24" width="38" height="38" rx="10" fill="#181a20" stroke="#3f3f46"/>
+    <text x="653" y="49" text-anchor="middle" font-size="18" fill="#ffffff">🎧</text>
+    <text x="688" y="42" font-size="16" font-weight="800" letter-spacing="1.2" fill="#fafafa">48 kHz STUDIO AUDIO + FASTSTART</text>
+    <text x="688" y="68" font-size="13.5" fill="#a1a1aa">Prioritizes native 48 kHz Opus &amp; high-bitrate AAC (.m4a) with lossless</text>
+    <text x="688" y="90" font-size="13.5" fill="#a1a1aa">FFmpeg +genpts &amp; +faststart remux for crisp, instant VC playback.</text>
+
+    <!-- Card 3 -->
+    <rect x="0" y="142" width="588" height="122" rx="14" fill="url(#cardBg)" stroke="#27272a" stroke-width="1.4"/>
+    <rect x="22" y="166" width="38" height="38" rx="10" fill="#181a20" stroke="#3f3f46"/>
+    <text x="41" y="191" text-anchor="middle" font-size="18" fill="#ffffff">🚀</text>
+    <text x="76" y="184" font-size="16" font-weight="800" letter-spacing="1.2" fill="#fafafa">HTTP 206 SEEKABLE &amp; 0.03s CACHE</text>
+    <text x="76" y="210" font-size="13.5" fill="#a1a1aa">Serves verified media via FileResponse with full Accept-Ranges: bytes</text>
+    <text x="76" y="232" font-size="13.5" fill="#a1a1aa">support so browsers &amp; bots seek smoothly and replay in 30 ms.</text>
+
+    <!-- Card 4 -->
+    <rect x="612" y="142" width="588" height="122" rx="14" fill="url(#cardBg)" stroke="#27272a" stroke-width="1.4"/>
+    <rect x="634" y="166" width="38" height="38" rx="10" fill="#181a20" stroke="#3f3f46"/>
+    <text x="653" y="191" text-anchor="middle" font-size="18" fill="#ffffff">🧹</text>
+    <text x="688" y="184" font-size="16" font-weight="800" letter-spacing="1.2" fill="#fafafa">AUTO-CLEAN JANITOR + HOT COOKIES</text>
+    <text x="688" y="210" font-size="13.5" fill="#a1a1aa">10-min background janitor prunes 6h expired media (2 GB / 400 cap)</text>
+    <text x="688" y="232" font-size="13.5" fill="#a1a1aa">while watching cookies.txt mtime for zero-downtime hot reloads.</text>
+  </g>
+</svg>

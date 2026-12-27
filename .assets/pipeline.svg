@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 170" width="1200" height="170">
+  <rect width="1200" height="170" rx="16" fill="#090a0e" stroke="#27272a" stroke-width="1.4"/>
+  <g font-family="'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif">
+    <!-- Step 1 -->
+    <rect x="28" y="34" width="246" height="102" rx="12" fill="#12141b" stroke="#3f3f46" stroke-width="1.2"/>
+    <text x="151" y="66" text-anchor="middle" font-size="12" font-weight="800" letter-spacing="2" fill="#a1a1aa">01 · REQUEST</text>
+    <text x="151" y="92" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">/stream/{video_id}</text>
+    <text x="151" y="114" text-anchor="middle" font-size="12" fill="#71717a">Key Auth • L1 Cache Check</text>
+
+    <path d="M282 85 H316" stroke="#52525b" stroke-width="2" stroke-linecap="round"/>
+    <polygon points="314,79 324,85 314,91" fill="#e4e4e7"/>
+
+    <!-- Step 2 -->
+    <rect x="328" y="34" width="246" height="102" rx="12" fill="#12141b" stroke="#3f3f46" stroke-width="1.2"/>
+    <text x="451" y="66" text-anchor="middle" font-size="12" font-weight="800" letter-spacing="2" fill="#a1a1aa">02 · PARALLEL RACE</text>
+    <text x="451" y="92" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">Multi-Client Resolver</text>
+    <text x="451" y="114" text-anchor="middle" font-size="12" fill="#71717a">Node V8 JIT • Hot Cookies</text>
+
+    <path d="M582 85 H616" stroke="#52525b" stroke-width="2" stroke-linecap="round"/>
+    <polygon points="614,79 624,85 614,91" fill="#e4e4e7"/>
+
+    <!-- Step 3 -->
+    <rect x="628" y="34" width="246" height="102" rx="12" fill="#12141b" stroke="#3f3f46" stroke-width="1.2"/>
+    <text x="751" y="66" text-anchor="middle" font-size="12" font-weight="800" letter-spacing="2" fill="#a1a1aa">03 · VERIFY &amp; REMUX</text>
+    <text x="751" y="92" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">1 MB Ranged + FFmpeg</text>
+    <text x="751" y="114" text-anchor="middle" font-size="12" fill="#71717a">Byte Check • +genpts +faststart</text>
+
+    <path d="M882 85 H916" stroke="#52525b" stroke-width="2" stroke-linecap="round"/>
+    <polygon points="914,79 924,85 914,91" fill="#e4e4e7"/>
+
+    <!-- Step 4 -->
+    <rect x="928" y="34" width="244" height="102" rx="12" fill="#181a22" stroke="#e4e4e7" stroke-width="1.4"/>
+    <text x="1050" y="66" text-anchor="middle" font-size="12" font-weight="800" letter-spacing="2" fill="#e4e4e7">04 · DELIVER</text>
+    <text x="1050" y="92" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">HTTP 206 Stream</text>
+    <text x="1050" y="114" text-anchor="middle" font-size="12" fill="#a1a1aa">Zero-Cut • 0.03s Replay</text>
+  </g>
+</svg>

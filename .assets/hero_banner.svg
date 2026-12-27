@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 154" width="800" height="154">
+  <defs>
+    <linearGradient id="bgD" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#07090f"/>
+      <stop offset="55%" stop-color="#0d111a"/>
+      <stop offset="100%" stop-color="#131826"/>
+    </linearGradient>
+    <linearGradient id="accentD" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#06B6D4"/>
+      <stop offset="50%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#10B981"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1.5" y="1.5" width="797" height="151" rx="20" fill="url(#bgD)" stroke="#272d3d" stroke-width="1.5"/>
+
+  <!-- Terminal Window Dots -->
+  <circle cx="30" cy="28" r="5" fill="#ef4444" opacity="0.85"/>
+  <circle cx="48" cy="28" r="5" fill="#f59e0b" opacity="0.85"/>
+  <circle cx="66" cy="28" r="5" fill="#10b981" opacity="0.85"/>
+  <text x="86" y="32" font-family="'SF Mono', Consolas, monospace" font-size="11.5" fill="#64748b">aurixyt-api — v7.4 studio</text>
+
+  <!-- Right Live 200 OK Pill -->
+  <g transform="translate(646, 15)">
+    <rect width="128" height="26" rx="13" fill="#0f2922" stroke="#10b981" stroke-opacity="0.55"/>
+    <circle cx="18" cy="13" r="3.8" fill="#10b981">
+      <animate attributeName="opacity" values="1;0.25;1" dur="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="74" y="17" text-anchor="middle" font-family="'SF Mono', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2" fill="#34d399">200 OK · LIVE</text>
+  </g>
+
+  <!-- Main Title -->
+  <text x="400" y="88" text-anchor="middle" font-family="'SF Pro Display', 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="44" font-weight="900" letter-spacing="6" fill="#ffffff">AURIXYT · API</text>
+  <text x="400" y="114" text-anchor="middle" font-family="'SF Mono', Consolas, monospace" font-size="12.5" font-weight="600" letter-spacing="2.8" fill="#94a3b8">HIGH-SPEED STUDIO MEDIA ENGINE  ·  BY @kGodL</text>
+
+  <!-- Animated Bottom Signal Line -->
+  <rect x="60" y="134" width="680" height="3" rx="1.5" fill="#1e2433"/>
+  <rect x="60" y="134" width="180" height="3" rx="1.5" fill="url(#accentD)">
+    <animate attributeName="x" values="60;560;60" dur="4.2s" repeatCount="indefinite"/>
+  </rect>
+</svg>
