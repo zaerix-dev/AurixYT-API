@@ -780,7 +780,7 @@ async def _ytdlp_download_exact(
     return None
 
 
-async def _crystal_serve_media(vid: str, url_or_id: str, is_video: bool):
+async def _crystal_serve_media(vid: str, url_or_id: str, is_video: bool, inline: bool = False):
     """
     100% Crystal-Stable Non-Stop Engine:
     - Always verifies complete file + lossless +genpts/+faststart remux
@@ -796,7 +796,7 @@ async def _crystal_serve_media(vid: str, url_or_id: str, is_video: bool):
         return FileResponse(
             cached_file,
             media_type=_media_type_for(ext_low, is_video),
-            filename=os.path.basename(cached_file),
+            filename=None if inline else os.path.basename(cached_file),
             headers={"X-Aurix-Cache": "HIT", "X-Aurix-Engine": "v7.4-studio"},
         )
 
@@ -809,7 +809,7 @@ async def _crystal_serve_media(vid: str, url_or_id: str, is_video: bool):
             return FileResponse(
                 cached_file,
                 media_type=_media_type_for(ext_low, is_video),
-                filename=os.path.basename(cached_file),
+                filename=None if inline else os.path.basename(cached_file),
                 headers={"X-Aurix-Cache": "HIT-LOCK", "X-Aurix-Engine": "v7.4-studio"},
             )
 
@@ -830,7 +830,7 @@ async def _crystal_serve_media(vid: str, url_or_id: str, is_video: bool):
             return FileResponse(
                 file_path,
                 media_type=_media_type_for(ext_low, is_video),
-                filename=os.path.basename(file_path),
+                filename=None if inline else os.path.basename(file_path),
                 headers={"X-Aurix-Cache": "VERIFIED-DL", "X-Aurix-Engine": "v7.4-studio"},
             )
 
@@ -987,7 +987,7 @@ async def stream_endpoint(
     vid = _extract_vidid(video_id)
     if not vid:
         raise HTTPException(status_code=400, detail="Invalid video ID")
-    return await _crystal_serve_media(vid, vid, is_video)
+    return await _crystal_serve_media(vid, vid, is_video, inline=True)
 
 
 @app.get("/debug")
